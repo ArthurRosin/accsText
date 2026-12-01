@@ -1,27 +1,45 @@
 commodity,pilar,vencimento
-Soja,SU6,2026-08-21
-Soja,SX6,2026-10-23
 Soja,SF7,2026-12-24
 Soja,SH7,2027-02-19
 Soja,SK7,2027-04-23
 Soja,SN7,2027-06-25
+Soja,SQ7,2027-07-23
+Soja,SU7,2027-08-27
 Soja,SX7,2027-10-22
-Milho CBOT,CU6,2026-08-21
-Milho CBOT,CZ6,2026-11-20
+Soja,SF8,2027-12-23
+Soja,SH8,2028-02-25
+#Soja,SK8,2028-04-21
+#Soja,SN8,2028-06-23
+#Soja,SQ8,2028-07-21
+#Soja,SU8,2028-08-25
+#Soja,SX8,2028-10-27
+#Soja,SF9,2028-12-22
+
 Milho CBOT,CH7,2027-02-19
 Milho CBOT,CK7,2027-04-23
 Milho CBOT,CN7,2027-06-25
 Milho CBOT,CU7,2027-08-27
 Milho CBOT,CZ7,2027-11-26
-Milho B3,CCMU6,2026-09-14
-Milho B3,CCMX6,2026-11-16
+#Milho CBOT,CH8,2028-02-25
+#Milho CBOT,CK8,2028-04-21
+#Milho CBOT,CN8,2028-06-23
+#Milho CBOT,CU8,2028-08-25
+#Milho CBOT,CZ8,2028-11-24
+
 Milho B3,CCMF7,2027-01-15
 Milho B3,CCMH7,2027-03-15
 Milho B3,CCMK7,2027-05-17
 Milho B3,CCMN7,2027-07-15
 Milho B3,CCMU7,2027-09-14
-Algodão,CTV6,2026-09-11
-Algodão,CTZ6,2026-11-13
+#Milho B3,CCMX7,2027-11-16
+#Milho B3,CCMF8,2028-01-17
+#Milho B3,CCMH8,2028-03-15
+#Milho B3,CCMK8,2028-05-15
+#Milho B3,CCMN8,2028-07-17
+#Milho B3,CCMQ8,2028-08-15
+#Milho B3,CCMU8,2028-09-15
+#Milho B3,CCMX8,2028-11-16
+
 Algodão,CTH7,2027-02-05
 Algodão,CTK7,2027-04-16
 Algodão,CTN7,2027-06-11
@@ -29,17 +47,42 @@ Algodão,CTV7,2027-09-10
 Algodão,CTZ7,2027-11-12
 Algodão,CTH8,2028-02-11
 Algodão,CTK8,2028-04-13
-Óleo de soja,BOU6,2026-08-21
-Óleo de soja,BOV6,2026-09-25
-Óleo de soja,BOZ6,2026-11-20
+#Algodão,CTN8,2028-06-09
+#Algodão,CTV8,2028-09-15
+#Algodão,CTZ8,2028-11-10
+
+Óleo de soja,BOF7,2026-12-24
 Óleo de soja,BOH7,2027-02-19
 Óleo de soja,BOK7,2027-04-23
 Óleo de soja,BON7,2027-06-25
 Óleo de soja,BOQ7,2027-07-23
 Óleo de soja,BOU7,2027-08-27
-Farelo de soja,SMU6,2026-08-21
-Farelo de soja,SMV6,2026-09-25
-Farelo de soja,SMZ6,2026-11-20
+Óleo de soja,BOV7,2027-09-24
+Óleo de soja,BOZ7,2027-11-26
+Óleo de soja,BOF8,2027-12-23
+Óleo de soja,BOH8,2028-02-25
+#Óleo de soja,BOK8,2028-04-21
+#Óleo de soja,BON8,2028-06-23
+#Óleo de soja,BOQ8,2028-07-21
+#Óleo de soja,BOU8,2028-08-25
+#Óleo de soja,BOV8,2028-09-22
+#Óleo de soja,BOZ8,2028-11-24
+#Óleo de soja,BOF9,2028-12-22
+
 Farelo de soja,SMF7,2026-12-24
 Farelo de soja,SMH7,2027-02-19
 Farelo de soja,SMK7,2027-04-23
+Farelo de soja,SMN7,2027-06-25
+Farelo de soja,SMQ7,2027-07-23
+Farelo de soja,SMU7,2027-08-27
+Farelo de soja,SMV7,2027-09-24
+Farelo de soja,SMZ7,2027-11-26
+Farelo de soja,SMF8,2027-12-23
+#Farelo de soja,SMH8,2028-02-25
+#Farelo de soja,SMK8,2028-04-21
+#Farelo de soja,SMN8,2028-06-23
+#Farelo de soja,SMQ8,2028-07-21
+#Farelo de soja,SMU8,2028-08-25
+#Farelo de soja,SMV8,2028-09-22
+#Farelo de soja,SMZ8,2028-11-24
+#Farelo de soja,SMF9,2028-12-22
